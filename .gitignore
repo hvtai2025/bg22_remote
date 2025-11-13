@@ -1,0 +1,29 @@
+# Build artifacts
+obj/
+bin/
+*.o
+*.exe
+*.out
+bg22_remote
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Dependencies
+*.d
